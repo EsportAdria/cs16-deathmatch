@@ -170,6 +170,8 @@
         "redm_mode_title_hud_y": "0.85",
 
     // ReGameDLL Settings
+        "mp_timelimit": "10",
+        "mp_respawn_immunitytime": "2",
         "mp_freeforall": "1",
         "bot_deathmatch": "1",
         "bot_defer_to_human": "0",

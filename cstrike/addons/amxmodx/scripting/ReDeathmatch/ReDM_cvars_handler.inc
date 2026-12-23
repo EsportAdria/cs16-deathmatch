@@ -77,7 +77,17 @@ CvarsHandler_ApplyCvars(const JSON: objCvars) {
 
         new key[32], value[32]
         json_object_get_name(objCvars, i, key, charsmax(key))
-        json_get_string(cvarSetting, value, charsmax(value))
+        switch (json_get_type(cvarSetting)) {
+            case JSONBoolean: num_to_str(json_get_bool(cvarSetting), value, charsmax(value))
+            case JSONNumber: {
+                new Float: number = json_get_real(cvarSetting)
+                if (number == float(json_get_number(cvarSetting)))
+                    num_to_str(json_get_number(cvarSetting), value, charsmax(value))
+                else // "%.3f" cuts instead of rounding
+                    formatex(value, charsmax(value), "%.3f", number + (number < 0.0 ? -0.0005 : 0.0005))
+            }
+            default: json_get_string(cvarSetting, value, charsmax(value))
+        }
 
         ChangeValue(key, value)
 

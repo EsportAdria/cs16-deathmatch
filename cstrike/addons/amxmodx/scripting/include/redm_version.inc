@@ -6,6 +6,6 @@
 // redm version
 #define REDM_VERSION_MAJOR 1
 #define REDM_VERSION_MINOR 0
-#define REDM_VERSION_PATCH "0-b11"
+#define REDM_VERSION_PATCH "0-b11-manual"
 
 #define REDM_VERSION fmt("%i.%i.%s", REDM_VERSION_MAJOR, REDM_VERSION_MINOR, REDM_VERSION_PATCH)

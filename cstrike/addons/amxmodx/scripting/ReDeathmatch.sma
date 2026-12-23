@@ -92,6 +92,12 @@ public plugin_cfg() {
     CallApi_Initialized()
 }
 
+// server.cfg runs after plugin_cfg() and would win over the config's cvars.
+public OnConfigsExecuted() {
+    if (IsActive())
+        CvarsHandler_Load(Config_GetCurrent())
+}
+
 public plugin_end() {
     if (!IsActive())
         return
