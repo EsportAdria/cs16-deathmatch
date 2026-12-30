@@ -1,6 +1,6 @@
-# CS 1.6 Deathmatch for the EsportAdria panel
+# CS 1.6 Deathmatch for 5Stack panels
 
-Private copy of [ReDeathmatch](https://github.com/ReDeathmatch/ReDeathmatch_AMXX) 1.0.0-b11 (MIT). All credit for the plugin goes to Sergey Shorokhov and its contributors.
+Changed copy of [ReDeathmatch](https://github.com/ReDeathmatch/ReDeathmatch_AMXX) 1.0.0-b11 (MIT). All credit for the plugin goes to Sergey Shorokhov and its contributors.
 
 Changes here:
 
@@ -10,4 +10,4 @@ Changes here:
 - The version is marked as a manual build, which turns the update check off.
 - `scripts/build-release.sh` compiles the plugins and builds the release zip.
 
-It needs ReHLDS, ReGameDLL and ReAPI, which our server image brings.
+It needs ReHLDS, ReGameDLL and ReAPI, which the CS 1.6 game server image of a 5Stack panel brings.
